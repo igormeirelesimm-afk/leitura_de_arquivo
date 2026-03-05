@@ -1,0 +1,24 @@
+
+dados=open("itinerario_onibus.txt")
+
+antiga=" "
+atual=" "
+primeira=True
+lista=[]
+ausentes=[]
+
+for line in dados:
+  if primeira:
+    primeira=False
+    continue 
+  lista=line.strip().split("\t")
+  if antiga==" " or antiga>lista[1]:
+    antiga=lista[1]
+  if atual==" " or atual<lista[1]:
+    atual=lista[1]
+  if lista[5].split()==" ":
+    ausentes.append=lista
+  print(lista)
+
+print(antiga)
+print(atual)
